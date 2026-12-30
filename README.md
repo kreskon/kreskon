@@ -1,7 +1,6 @@
 <a href="https://kreskon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png"><img alt="Kreskon. We build what you meant. Websites and software built around your problem" src="assets/header-light.png" width="100%"></picture></a>
 
-We design and build websites, mobile and desktop apps, and online schools. Tell us what isn't working, and we'll put the task, the price and the dates in writing.
-
+We design and build websites, mobile and desktop apps, and online schools. Tell us what isn't working and we will take care of it.
 <a href="https://kreskon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dark.png"><img alt="Discuss your project" src="assets/project-light.png" height="40"></picture></a>&nbsp;
 <a href="https://t.me/kreskon_agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/telegram-dark.png"><img alt="Write to us on Telegram" src="assets/telegram-light.png" height="40"></picture></a>&nbsp;
 <a href="https://t.me/kreskon_blog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blog-dark.png"><img alt="Our blog on Telegram" src="assets/blog-light.png" height="40"></picture></a>&nbsp;
